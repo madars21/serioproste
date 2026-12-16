@@ -73,11 +73,11 @@
 
     /* 2x2 icon grid */
     .grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       column-gap: 72px;
       row-gap: 52px;
-      justify-items: center;
     }
 
     .item {
@@ -326,7 +326,7 @@
 
     @media (max-width: 480px) {
       .heading { font-size: 1.25rem; }
-      .grid { column-gap: 28px; row-gap: 36px; }
+      .grid { column-gap: 40px; row-gap: 36px; }
       .glow-card { width: 108px; height: 108px; border-radius: 22px; }
       .glow-card::before, .glow-card::after { border-radius: calc(22px + var(--border-size)); }
       .icon-wrap { border-radius: 22px; }
@@ -345,7 +345,7 @@
     <div class="grid">
 
       <!-- Skool — real logo image -->
-      <a href="https://skool.serioproste.com/" target="_blank" rel="noopener" class="item">
+      <a href="https://www.skool.com/serio-proste-8618/about" target="_blank" rel="noopener" class="item">
         <div class="glow-card">
           <div class="icon-wrap">
             <img src="skool-logo.png" alt="Skool logo" class="anim-float" style="mix-blend-mode:multiply;">
@@ -354,17 +354,7 @@
         <span class="label">Społeczność</span>
       </a>
 
-      <!-- Kursy — monk character image (swapped to top-right) -->
-      <a href="https://programy.serioproste.com/courses" target="_blank" rel="noopener" class="item">
-        <div class="glow-card">
-          <div class="icon-wrap">
-            <img src="Whisk_199ec14fb06f88bb8394521bbf823c70eg-removebg-preview.png" alt="Kursy" class="anim-sway">
-          </div>
-        </div>
-        <span class="label">Kursy</span>
-      </a>
-
-      <!-- Newsletter — envelope SVG (swapped to bottom-left) -->
+      <!-- Newsletter — envelope SVG -->
       <a href="https://newsletter.serioproste.com/" target="_blank" rel="noopener" class="item">
         <div class="glow-card">
           <div class="icon-wrap">
